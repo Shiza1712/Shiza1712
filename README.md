@@ -1,3 +1,7 @@
+Visit My Portfolio 
+https://anabiya-portfolio.my.canva.site/
+
+
 # Hi, I'm Anabiya Siddiqui 👋
 
 Full-Stack Developer building real-world software solutions. I work across .NET, React, Python, SQL, and modern web technologies, with 2+ years of freelance development experience. Currently exploring DSA, AI-powered applications, and scalable software systems.
