@@ -1,5 +1,5 @@
 Visit My Portfolio 
-https://anabiya-portfolio.my.canva.site/
+https://anabiya-portfolio-live2.vercel.app/
 
 
 # Hi, I'm Anabiya Siddiqui 👋
